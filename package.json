@@ -1,0 +1,24 @@
+{
+  "name": "meowcv-web",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/src/functions/*.js",
+  "scripts": {
+    "build": "tsc --removeComments && pnpm --dir client build",
+    "build:api": "tsc --removeComments",
+    "build:client": "pnpm --dir client build",
+    "start": "func start",
+    "dev:client": "pnpm --dir client dev",
+    "test": "node --test dist/src/**/*.test.js dist/tests/**/*.test.js"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
