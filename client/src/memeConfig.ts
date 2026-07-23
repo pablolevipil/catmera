@@ -16,6 +16,7 @@ export interface IMemeReaction {
 export interface IMemeConfig {
     thresholds: {
         eyeOpening: number;
+        mouthPeek: number;
         mouthOpening: number;
         squinting: number;
         mouthAsymmetry: number;
@@ -26,7 +27,8 @@ export interface IMemeConfig {
 export const defaultMemeConfig: IMemeConfig = {
     thresholds: {
         eyeOpening: 0.025,
-        mouthOpening: 0.03,
+        mouthPeek: 0.018,
+        mouthOpening: 0.055,
         squinting: 0.018,
         mouthAsymmetry: 0.014,
     },
@@ -34,7 +36,7 @@ export const defaultMemeConfig: IMemeConfig = {
         {
             id: "tongue",
             label: "Lengua afuera",
-            description: "Boca abierta",
+            description: "Toda la lengua afuera",
             imageUrl: catTongue,
         },
         {
@@ -52,7 +54,7 @@ export const defaultMemeConfig: IMemeConfig = {
         {
             id: "disgust",
             label: "Desagrado",
-            description: "Boca ladeada",
+            description: "Poquita lengua afuera",
             imageUrl: catDisgust,
         },
         {

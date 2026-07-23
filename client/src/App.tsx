@@ -223,7 +223,7 @@ function getReactionId({ faceLandmarks, thresholds }: { faceLandmarks: ILandmark
     if (measurements.mouthOpening > thresholds.mouthOpening) return "tongue";
     if (measurements.eyeOpening > thresholds.eyeOpening) return "shock";
     if (measurements.eyeOpening < thresholds.squinting) return "glare";
-    if (measurements.mouthAsymmetry > thresholds.mouthAsymmetry) return "disgust";
+    if (measurements.mouthOpening > thresholds.mouthPeek || measurements.mouthAsymmetry > thresholds.mouthAsymmetry) return "disgust";
     return "neutral";
 }
 

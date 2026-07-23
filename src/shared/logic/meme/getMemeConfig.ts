@@ -6,7 +6,8 @@ import { jsonResponse } from "../../utils/json.util";
 const memeConfig: IMemeConfig = {
     thresholds: {
         eyeOpening: 0.025,
-        mouthOpening: 0.03,
+        mouthPeek: 0.018,
+        mouthOpening: 0.055,
         squinting: 0.018,
         mouthAsymmetry: 0.014,
     },
